@@ -67,10 +67,17 @@ I say I love you</p>
 
   </div>
 </article>
-<div class="share" lang="en" dir="ltr" data-url="https://pickingflowersalongtheway.blog/posts/a-misunderstanding/" data-title="A misunderstanding">
-  <button class="share__action share__link" type="button" hidden>Share link</button>
-  <a class="share__action share__story" href="/cards/a-misunderstanding-story.jpg?v=5adea6e9" download="a-misunderstanding.jpg">Image for Stories</a>
-  <span class="share__status" role="status"></span>
+<div class="share" lang="en" dir="ltr">
+  <button class="share__action" type="button" popovertarget="share-card">Share</button>
+  <div class="share__card" id="share-card" popover role="dialog" aria-label="Share this post" data-url="https://pickingflowersalongtheway.blog/posts/a-misunderstanding/" data-title="A misunderstanding">
+    <button class="share__close" type="button" popovertarget="share-card" popovertargetaction="hide" aria-label="Close">&times;</button>
+    <img class="share__preview" src="/cards/a-misunderstanding-story.jpg?v=5adea6e9" width="1080" height="1920" loading="lazy" alt="Image for sharing, with a crown imperial and the title: A misunderstanding">
+    <div class="share__actions">
+      <a class="share__action share__image" href="/cards/a-misunderstanding-story.jpg?v=5adea6e9" download="a-misunderstanding.jpg">Save image</a>
+      <button class="share__action share__link" type="button" hidden>Copy link</button>
+    </div>
+    <p class="share__status" role="status"></p>
+  </div>
 </div>
 <nav class="post-nav" aria-label="More posts" lang="en" dir="ltr">
   <a class="post-nav__link post-nav__link--older" href="/posts/if-not-love/" rel="prev">
