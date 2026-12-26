@@ -698,6 +698,42 @@ main {
 }
 
 /* ==========================================================================
+   Share row
+   ========================================================================== */
+
+.share {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-s) var(--space);
+  margin-block-start: var(--space-l);
+  font-size: var(--step--1);
+  color: var(--ink-muted);
+}
+
+/* One look for the button and the link beside it. The padding makes each a
+   comfortable tap target. */
+.share__action {
+  padding: 0.4em 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  text-decoration-thickness: from-font;
+  cursor: pointer;
+}
+
+.share__action[hidden] {
+  display: none;
+}
+
+.share__status {
+  overflow-wrap: anywhere;
+}
+
+/* ==========================================================================
    Older / newer post links
    ========================================================================== */
 
