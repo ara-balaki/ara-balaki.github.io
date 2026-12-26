@@ -600,10 +600,19 @@ main {
    Post list
    ========================================================================== */
 
+/* As wide as the tagline above it on the home page (about 27.5em of the small
+   step). Phones are narrower than this and use their full width. */
 .post-list {
   list-style: none;
+  max-inline-size: calc(var(--step--1) * 27.5);
   margin: 0;
   padding: 0;
+}
+
+/* Centred under the plate on the home page; elsewhere it stays on the start
+   side, under the page heading. */
+main > .post-list {
+  margin-inline: auto;
 }
 
 .post-list > li + li {
@@ -614,6 +623,13 @@ main {
    under its title rather than across the column from it. */
 .post-list > li {
   text-align: start;
+}
+
+/* A Kurdish entry's box shrinks to its text, so it sits on the list's own
+   start side, in line with the English ones, while the text inside it still
+   reads and aligns from the right. */
+.post-list > li[dir='rtl'] {
+  inline-size: fit-content;
 }
 
 .post-list__title {
