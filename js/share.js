@@ -1,5 +1,5 @@
 /**
- * The share card under a post. The card opens and closes on its own (it is a
+ * The share card of a post. The card opens and closes on its own (it is a
  * popover) and its image is a plain download, so this only adds what needs a
  * script: copying the link and, on phones, the system share sheet.
  */
@@ -48,13 +48,13 @@
     return;
   }
 
-  const HOLD = 'Press and hold the image to save it.';
+  const HOLD = 'Press and hold the card to save it.';
   const probe = new File([''], 'story.jpg', { type: 'image/jpeg' });
   const canShareImage = Boolean(navigator.canShare && navigator.canShare({ files: [probe] }));
-  if (canShareImage) image.textContent = 'Share image';
+  if (canShareImage) image.textContent = 'Share card';
 
   // Fetched when the card opens: the share sheet only opens straight after a
-  // tap, so the image has to be ready before "Share image" is pressed.
+  // tap, so the image has to be ready before "Share card" is pressed.
   let file;
   const load = async () => {
     const response = await fetch(image.href);

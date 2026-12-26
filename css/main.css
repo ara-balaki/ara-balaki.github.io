@@ -717,11 +717,6 @@ main > .post-list {
    Share
    ========================================================================== */
 
-.share {
-  margin-block-start: var(--space-l);
-  font-size: var(--step--1);
-}
-
 /* One look for buttons and links. The padding makes each a comfortable tap
    target. */
 .share__action {
@@ -736,6 +731,13 @@ main > .post-list {
   cursor: pointer;
 }
 
+/* Beside the date. The negative margin keeps the tap target from making the
+   line taller. */
+.share__open {
+  margin-block: -0.6em;
+  margin-inline-start: var(--space);
+}
+
 .share__action[hidden] {
   display: none;
 }
@@ -748,6 +750,7 @@ main > .post-list {
   border: 1px solid var(--rule);
   background: var(--paper);
   color: var(--ink-muted);
+  font-size: var(--step--1);
   text-align: center;
 }
 
